@@ -94,7 +94,8 @@ Where:
 
 ## Graph (plotted from observed readings)
 
-<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
+<img <img width="1600" height="1018" alt="image" src="https://github.com/user-attachments/assets/6625633f-131c-4bd5-9b46-823d9d5a2c9f" />
+width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
 
 ## Calculations
 
