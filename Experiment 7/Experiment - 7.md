@@ -128,7 +128,8 @@ $$h_{re} = \left.\frac{\Delta V_{be}}{\Delta V_{ce}}\right|_{i_b\,=\,constant} =
 
 ## GRAPH (plotted from observed readings):
 
-<img width="800" alt="CE input and output characteristics" src="images/exp7_ce.png" />
+<img<img width="1600" height="689" alt="image" src="https://github.com/user-attachments/assets/692b9d93-c5f8-45f6-9d6c-3fff8463302b" />
+ width="800" alt="CE input and output characteristics" src="images/exp7_ce.png" />
 
 ## CALCULATION (from the observed readings):
 
