@@ -106,7 +106,8 @@ All three trials are about 5 % below theory. This comes from transistor and stra
 
 ## GRAPH:
 
-<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+<img<img width="1600" height="1018" alt="image" src="https://github.com/user-attachments/assets/cf010a63-357b-49b6-bdae-66f74874f8ed" />
+ width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
 
 The frequency falls as C<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{C_{eq}}\) predicts.
 
